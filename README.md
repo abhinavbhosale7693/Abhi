@@ -52,3 +52,12 @@ AI & Tools
 - "LinkedIn" (https://www.linkedin.com/in/abhinav-bhosale-491597452/)
 
 Always learning. Always building.🚀
+---
+
+📈 GitHub Statistics
+
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=abhinavbhosale7693&show_icons=true&theme=tokyonight&hide_border=true)
+
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=abhinavbhosale7693&layout=compact&theme=tokyonight&hide_border=true)
+
+"GitHub Streak" (https://streak-stats.demolab.com?user=abhinavbhosale7693&theme=tokyonight&hide_border=true)
